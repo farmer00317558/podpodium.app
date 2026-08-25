@@ -1,3 +1,5 @@
+
+
 # The Web Application of PodPodium
 
 PodPodium is a privacy-focused account-free general podcast client.
@@ -17,7 +19,7 @@ PodPodium is a privacy-focused account-free general podcast client.
 
 ## Mobile Application
 
-You can alse download and install the mobile application from AppStore or Google Play. It offers more features:
+You can also download and install the mobile application from AppStore or Google Play. It offers more features:
 
 - Podcast notes, insert current timestamp.
 - Dark mode.
